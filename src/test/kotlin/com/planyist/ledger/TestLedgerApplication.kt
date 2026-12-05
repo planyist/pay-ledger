@@ -1,4 +1,4 @@
-package com.example.ledger
+package com.planyist.ledger
 
 import org.springframework.boot.fromApplication
 import org.springframework.boot.with
