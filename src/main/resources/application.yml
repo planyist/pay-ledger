@@ -1,10 +1,10 @@
 spring:
   application:
-    name: ledger
+    name: pay-ledger
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/ledger}
-    username: ${DB_USERNAME:ledger}
-    password: ${DB_PASSWORD:ledger}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/pay_ledger}
+    username: ${DB_USERNAME:pay_ledger}
+    password: ${DB_PASSWORD:pay_ledger}
     hikari:
       maximum-pool-size: 10
   flyway:

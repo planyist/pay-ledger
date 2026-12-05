@@ -1,20 +1,20 @@
 services:
   postgres:
     image: postgres:18
-    container_name: ledger-postgres
+    container_name: pay-ledger-postgres
     environment:
-      POSTGRES_DB: ledger
-      POSTGRES_USER: ledger
-      POSTGRES_PASSWORD: ledger
+      POSTGRES_DB: pay_ledger
+      POSTGRES_USER: pay_ledger
+      POSTGRES_PASSWORD: pay_ledger
     ports:
       - "5432:5432"
     volumes:
-      - ledger-pgdata:/var/lib/postgresql
+      - pay-ledger-pgdata:/var/lib/postgresql
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ledger -d ledger"]
+      test: ["CMD-SHELL", "pg_isready -U pay-ledger -d pay-ledger"]
       interval: 5s
       timeout: 3s
       retries: 10
 
 volumes:
-  ledger-pgdata:
+  pay-ledger-pgdata:

@@ -7,7 +7,7 @@ plugins {
 
 group = "com.planyist"
 version = "0.0.1-SNAPSHOT"
-description = "ledger"
+description = "pay-ledger"
 
 java {
     toolchain {
